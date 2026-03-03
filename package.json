@@ -1,0 +1,22 @@
+{
+  "name": "code2faith-dark",
+  "publisher": "code2faith",
+  "displayName": "Code2Faith Dark",
+  "description": "Official Code2Faith Dark Theme",
+  "version": "0.0.3",
+  "engines": {
+    "vscode": "1.109^.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "code2faith",
+        "uiTheme": "vs-dark",
+        "path": "./themes/code2faith-color-theme.json"
+      }
+    ]
+  }
+}
